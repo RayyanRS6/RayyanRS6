@@ -18,7 +18,7 @@ I'm a Web Developer &amp; Marketing Automation Associate at **Growth Guild**, wh
 - ⚡ **Real-time systems:** WebRTC calling with sub-200ms agent presence (Redis + Socket.IO), authoritative WebSocket netcode with client prediction and reconciliation
 - 🧠 **Applied AI:** LLM agents with fairness evals, PyTorch/ResNet image classification, model-independent LLM orchestration (OpenAI, Anthropic, Gemini)
 - 🏗️ **Platforms:** multi-tenant SaaS on Cloudflare Workers and Supabase, Postgres row-level security, CRM automation at scale
-- 🔭 **Currently building:** [**Jobsy OS**](https://github.com/RayyanRS6/RecruitingOS) with Identified Talent Solutions, an AI-assisted hiring platform for small businesses
+- 🔭 **Currently building:** [**Jobsy OS**](https://github.com/RayyanRS6/JobsyOS) with Identified Talent Solutions, an AI-assisted hiring platform for small businesses
 - 🏫 **Also in progress:** [Edventure](https://github.com/RayyanRS6/Edventure), a school management platform where one Fastify API serves a Next.js admin site and an Expo mobile app, in English and Urdu
 
 ---
@@ -27,7 +27,7 @@ I'm a Web Developer &amp; Marketing Automation Associate at **Growth Guild**, wh
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Jobsy OS**](https://github.com/RayyanRS6/RecruitingOS) *(Identified Talent Solutions)* | AI drafts job posts, scores résumés against job requirements and interviews shortlisted candidates by email. Employers decide whom to shortlist and hire. | TypeScript, Next.js, Hono, Drizzle, PostgreSQL |
+| [**Jobsy OS**](https://github.com/RayyanRS6/JobsyOS) *(Identified Talent Solutions)* | AI drafts job posts, scores résumés against job requirements and interviews shortlisted candidates by email. Employers decide whom to shortlist and hire. | TypeScript, Next.js, Hono, Drizzle, PostgreSQL |
 | [**Orderly**](https://github.com/RayyanRS6/orderly) · [website](https://orderly.meerurayyan.workers.dev) | Multi-business WhatsApp ordering platform, in use at Fries &amp; Buns: customers order on WhatsApp, staff run menus and orders from a dashboard, and each business chooses its own AI model. | TypeScript, Hono, Supabase, Cloudflare Workers |
 | [**CallsFlow**](https://callsflow.io) *(client product, closed source)* | Browser-based WebRTC calling platform processing 1,000+ inbound calls/month across 50 U.S. states, with sub-200ms agent-presence updates via Redis + Socket.IO. | React, Node.js, Redis, WebRTC |
 | [**BallGame**](https://github.com/RayyanRS6/BallGame) · [play it](https://ballgamebeta.vercel.app) | HaxBall-style multiplayer football on a custom deterministic physics engine, with server-authoritative netcode, client prediction, snapshot interpolation and bot AI. | TypeScript, WebSockets, Canvas |
